@@ -3,283 +3,290 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Francisca Akambasi | IT Project Manager</title>
-  <meta name="description" content="Francisca (Francie) Akambasi, PMP and Scrum-certified IT Project Manager. Portfolio of IT, cloud, ERP, analytics, and healthcare technology project case studies." />
+  <title>Francisca Akambasi | Project Management &amp; AI-Enabled Delivery</title>
+  <meta name="description" content="Portfolio of Francisca Akambasi, PMP: project management and PMO operations, supported by growing capabilities in healthcare technology, IT support, cybersecurity and applied AI." />
+  <meta property="og:title" content="Francisca Akambasi | Project Management &amp; AI-Enabled Delivery" />
+  <meta property="og:description" content="PMP · PMO Operations · Agile Delivery · Healthcare IT · Cybersecurity" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23292820'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23F8F6F1' text-anchor='middle'%3EFA%3C/text%3E%3C/svg%3E" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet: the path and file name must match exactly (fixes the old styles.css / style.css mismatch) -->
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-  <!-- ============ HEADER ============ -->
-  <header class="site-header" id="top">
-    <div class="container nav-wrap">
-      <a href="#top" class="brand" aria-label="Back to top">
-        <span class="brand-mark">FA</span>
-        <span class="brand-text">Francisca Akambasi</span>
-      </a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-        <span></span><span></span><span></span>
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark">Francisca Akambasi</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle-label">Menu</span>
       </button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary">
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#labs">Labs</a>
+        <a href="#ai">Applied AI</a>
+        <a href="#credentials">Credentials</a>
         <a href="#about">About</a>
-        <a href="#work">Case Studies</a>
-        <a href="#approach">Approach</a>
-        <a href="#toolkit">Toolkit</a>
-        <a href="#contact" class="nav-cta">Let's talk</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- ============ HERO ============ -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="dot"></span> Open to IT PM &amp; PMO roles · Bear, DE · Remote / Hybrid</p>
-          <h1>I deliver IT projects that work <em>for the people</em> who use them.</h1>
-          <p class="lead">
-            PMP and Scrum-certified project manager bringing 9+ years of cross-sector experience in retail,
-            healthcare, and human services to IT project coordination, PMO operations, and technology delivery.
-          </p>
-          <div class="hero-actions">
-            <a href="#work" class="btn btn-primary">View case studies</a>
-            <a href="#contact" class="btn btn-ghost">Get in touch</a>
-          </div>
-        </div>
 
-        <aside class="hero-card" aria-label="Project status snapshot">
-          <div class="card-head">
-            <span class="mono">STATUS REPORT</span>
-            <span class="pill pill-green">On track</span>
-          </div>
-          <dl class="status-list">
-            <div><dt>Role</dt><dd>IT Project Manager</dd></div>
-            <div><dt>Certifications</dt><dd>PMP · Scrum</dd></div>
-            <div><dt>Scheduling</dt><dd>Primavera P6</dd></div>
-            <div><dt>Delivery</dt><dd>Agile · Waterfall · Hybrid</dd></div>
-          </dl>
-          <div class="progress-block">
-            <div class="progress-label"><span class="mono">Phase gates</span><span class="mono" data-count="5">0</span></div>
-            <ol class="phase-track">
-              <li>Initiate</li><li>Plan</li><li>Execute</li><li>Monitor</li><li>Close</li>
-            </ol>
-          </div>
-        </aside>
-      </div>
+    <!-- ================= A. HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="container hero-inner">
+        <p class="kicker">Portfolio</p>
+        <h1 id="hero-name">Francisca Akambasi</h1>
+        <p class="headline">Project Management &amp; AI-Enabled Delivery</p>
 
-      <div class="container">
-        <ul class="stat-strip">
-          <li><strong data-count="9" data-suffix="+">0</strong><span>Years cross-sector experience</span></li>
-          <li><strong>PMP</strong><span>Project Management Professional</span></li>
-          <li><strong>Scrum</strong><span>Certified Agile practitioner</span></li>
-          <li><strong>MSW</strong><span>University of Michigan</span></li>
+        <!-- The introduction text lives in assets/js/content.js (PROFESSIONAL INTRODUCTION) -->
+        <p class="hero-intro" id="hero-intro">
+          I'm a PMP-certified project manager with a professional background in retail, healthcare and
+          human services.
+        </p>
+
+        <ul class="capability-line" aria-label="Supporting capabilities">
+          <li>PMP</li>
+          <li>PMO Operations</li>
+          <li>Agile Delivery</li>
+          <li>Healthcare IT</li>
+          <li>Cybersecurity</li>
         </ul>
-      </div>
-    </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section id="about" class="section">
-      <div class="container about-grid reveal">
-        <div>
-          <p class="section-label">01 · About</p>
-          <h2>From human services to technology delivery</h2>
-        </div>
-        <div class="about-body">
-          <p>
-            I spent years coordinating care, schedules, and documentation for people who depended on it,
-            and I learned that a project succeeds or fails on clarity, follow-through, and trust. Today I
-            bring that same discipline to IT projects: clear charters, honest status reporting, tight RAID
-            management, and stakeholders who always know where things stand.
-          </p>
-          <p>
-            My background spans retail operations, healthcare-adjacent services, university research, and
-            nonprofit human services. I hold a BSW from the University of Wyoming and an MSW from the
-            University of Michigan, and I'm PMP and Scrum certified.
-          </p>
-          <ul class="value-list">
-            <li><strong>Stakeholder-first.</strong> I translate between technical teams and the people the work is for.</li>
-            <li><strong>Documentation that gets used.</strong> Charters, schedules, and logs people actually read.</li>
-            <li><strong>Calm under change.</strong> Structured change control instead of scope surprises.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CASE STUDIES ============ -->
-    <section id="work" class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
+        <dl class="hero-facts">
           <div>
-            <p class="section-label">02 · Case Studies</p>
-            <h2>Selected project work</h2>
+            <dt>Now</dt>
+            <dd>Portfolio Lead, Healthcare Technology &amp; Care Delivery at Atlas Project Ops<br />
+                AI-Enabled Healthcare IT Technician training at Per Scholas, through March 2027</dd>
           </div>
-          <p class="section-note">
-            Full-lifecycle case studies completed through simulation-based PMO engagements
-            (Live PMO / Atlas Project Operations), each with real PM artifacts.
-          </p>
-        </div>
+          <div data-open-to-block>
+            <dt>Open to</dt>
+            <!-- Text comes from openTo in assets/js/content.js -->
+            <dd data-open-to></dd>
+          </div>
+        </dl>
 
-        <div class="filters reveal" role="group" aria-label="Filter case studies">
-          <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter" data-filter="cloud" aria-pressed="false">Cloud &amp; Infrastructure</button>
-          <button class="filter" data-filter="erp" aria-pressed="false">ERP &amp; Finance</button>
-          <button class="filter" data-filter="analytics" aria-pressed="false">Analytics</button>
-          <button class="filter" data-filter="health" aria-pressed="false">Healthcare IT</button>
-        </div>
-
-        <div class="project-grid" id="project-grid">
-          <!-- Cards are rendered by script.js from the PROJECTS list -->
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-solid">Explore my work</a>
+          <!-- The resume button is controlled by "resumeFile" in assets/js/content.js -->
+          <a href="#" class="btn btn-outline" id="resume-btn" data-resume aria-disabled="true">Resume coming soon</a>
         </div>
       </div>
     </section>
 
-    <!-- ============ APPROACH ============ -->
-    <section id="approach" class="section">
+    <!-- ================= B. CAPABILITIES ================= -->
+    <section class="section" id="capabilities" aria-labelledby="cap-title">
       <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <p class="section-label">03 · Approach</p>
-            <h2>How I run a project</h2>
-          </div>
-          <p class="section-note">Every phase ends with a deliverable someone can review, approve, and act on.</p>
-        </div>
-
-        <ol class="approach-list">
-          <li class="reveal">
-            <span class="step mono">01</span>
-            <h3>Initiate</h3>
-            <p>Clarify the business case, sponsors, and success criteria.</p>
-            <span class="artifact mono">Project charter · Stakeholder register</span>
-          </li>
-          <li class="reveal">
-            <span class="step mono">02</span>
-            <h3>Plan</h3>
-            <p>Build the WBS, schedule, and risk picture before work begins.</p>
-            <span class="artifact mono">WBS · P6 schedule · RAID log</span>
-          </li>
-          <li class="reveal">
-            <span class="step mono">03</span>
-            <h3>Execute</h3>
-            <p>Run ceremonies, unblock teams, and keep work flowing.</p>
-            <span class="artifact mono">Sprint boards · Meeting minutes</span>
-          </li>
-          <li class="reveal">
-            <span class="step mono">04</span>
-            <h3>Monitor &amp; Control</h3>
-            <p>Report honestly, escalate early, and manage change formally.</p>
-            <span class="artifact mono">Status reports · Change requests · Steering decks</span>
-          </li>
-          <li class="reveal">
-            <span class="step mono">05</span>
-            <h3>Close</h3>
-            <p>Confirm acceptance, capture lessons, and hand off cleanly.</p>
-            <span class="artifact mono">Closure package · Lessons learned</span>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============ TOOLKIT ============ -->
-    <section id="toolkit" class="section section-alt">
-      <div class="container toolkit-grid">
-        <div class="reveal">
-          <p class="section-label">04 · Toolkit</p>
-          <h2>Tools, methods &amp; credentials</h2>
-        </div>
-
-        <div class="toolkit-cols">
-          <div class="tool-group reveal">
-            <h3>Planning &amp; Delivery</h3>
-            <ul class="chips">
-              <li>Primavera P6</li><li>Jira</li><li>Azure DevOps</li><li>Smartsheet</li><li>Asana</li><li>Notion</li>
-            </ul>
-          </div>
-          <div class="tool-group reveal">
-            <h3>Methods</h3>
-            <ul class="chips">
-              <li>Scrum</li><li>Agile</li><li>Waterfall</li><li>Hybrid</li><li>Phase-gate governance</li><li>RAID management</li><li>Change control</li>
-            </ul>
-          </div>
-          <div class="tool-group reveal">
-            <h3>Business &amp; Data</h3>
-            <ul class="chips">
-              <li>Excel</li><li>PowerPoint</li><li>Visio</li><li>HubSpot CRM</li><li>Process mapping</li><li>Requirements elicitation</li>
-            </ul>
-          </div>
-          <div class="tool-group reveal">
-            <h3>Credentials &amp; Education</h3>
-            <ul class="cred-list">
-              <li><span>PMP</span>Project Management Professional</li>
-              <li><span>Scrum</span>Scrum certification</li>
-              <li><span>MSW</span>University of Michigan</li>
-              <li><span>BSW</span>University of Wyoming</li>
-              <li><span>AA</span>Psychology</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section contact">
-      <div class="container contact-grid">
-        <div class="reveal">
-          <p class="section-label light">05 · Contact</p>
-          <h2>Have a project that needs a steady hand?</h2>
-          <p class="contact-lead">
-            I'm open to IT Project Manager, Project Coordinator, and PMO roles, remote or hybrid in the
-            Delaware / Philadelphia area.
+        <header class="section-header">
+          <p class="kicker">01 · Capabilities</p>
+          <h2 id="cap-title">One foundation, connected capabilities</h2>
+          <p class="section-intro">
+            Project management is how I work. The capabilities above it are where I'm applying it and
+            building new technical depth.
           </p>
-          <ul class="contact-links">
-            <!-- TODO: replace with your real email and LinkedIn URL -->
-            <li><a href="mailto:your.email@example.com" id="email-link">your.email@example.com</a></li>
-            <li><a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a></li>
-            <li><span>Bear, Delaware · Eastern Time</span></li>
-          </ul>
-        </div>
+        </header>
 
-        <form class="contact-form reveal" id="contact-form" novalidate>
-          <div class="field">
-            <label for="name">Name</label>
-            <input id="name" name="name" type="text" autocomplete="name" required />
-            <span class="error" aria-live="polite"></span>
+        <div class="cap-structure">
+          <div class="cap-pillars">
+            <article class="cap-card">
+              <p class="cap-num">02</p>
+              <h3>IT Support &amp; Healthcare Technology</h3>
+              <p>Hardware, operating systems, networking and troubleshooting, applied to technology that supports care delivery.</p>
+              <p class="cap-status">Google IT Support Professional Certificate · Per Scholas training in progress</p>
+            </article>
+            <article class="cap-card">
+              <p class="cap-num">03</p>
+              <h3>Cybersecurity</h3>
+              <p>Security fundamentals and governance, with a focus on how security work is planned and coordinated.</p>
+              <p class="cap-status">Coursework beginning 2027</p>
+            </article>
+            <article class="cap-card">
+              <p class="cap-num">04</p>
+              <h3>Artificial Intelligence</h3>
+              <p>Using ChatGPT, Claude, Gemini, Grok and Copilot to develop prompts, workflows, presentations, educational resources and project materials.</p>
+              <p class="cap-status">Developing capability</p>
+            </article>
           </div>
-          <div class="field">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" autocomplete="email" required />
-            <span class="error" aria-live="polite"></span>
+
+          <article class="cap-foundation">
+            <div>
+              <p class="cap-num">01 · Foundation</p>
+              <h3>Project Management &amp; PMO</h3>
+            </div>
+            <p>
+              Planning, governance, stakeholder coordination, risk management, reporting and project
+              documentation across Agile and phase-gate delivery.
+            </p>
+            <p class="cap-status">PMP · Scrum Master Certified (SMC®) · Asana Workflow Specialist · Primavera P6</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= C. EXPERIENCE ================= -->
+    <section class="section section-tinted" id="experience" aria-labelledby="xp-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="kicker">02 · Experience</p>
+          <h2 id="xp-title">Where I'm working and learning now</h2>
+        </header>
+
+        <!-- Built from EXPERIENCE in assets/js/content.js -->
+        <div class="xp-list" id="experience-list"></div>
+
+        <div class="early-block" id="earlier-block">
+          <h3 class="sub-heading">Earlier experience</h3>
+          <!-- Built from EARLIER EXPERIENCE in assets/js/content.js -->
+          <ul class="early-list" id="earlier-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= C0. SELECTED WORK ================= -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="kicker">03 · Selected work</p>
+          <h2 id="work-title">Portfolio leadership and project simulations</h2>
+          <p class="section-intro">
+            Simulations are training exercises, not work for the companies named in them. Scores and
+            rankings are my individual results. I used AI tools to help analyze options during the
+            simulations; weighing the recommendations and making the final decisions were my job.
+          </p>
+        </header>
+
+        <!-- Cards are built from SELECTED WORK in assets/js/content.js -->
+        <div class="work-grid" id="work-grid"></div>
+        <noscript><p>Please enable JavaScript to view selected work.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ================= C1. TECHNICAL LABS & DEMONSTRATIONS ================= -->
+    <section class="section section-tinted" id="labs" aria-labelledby="labs-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="kicker">04 · Technical labs</p>
+          <h2 id="labs-title">Labs &amp; demonstrations</h2>
+          <p class="section-intro">
+            Hands-on exercises from my AI-Enabled Healthcare IT Technician training at Per Scholas.
+            These are learning demonstrations, not paid professional work.
+          </p>
+        </header>
+
+        <!-- Filters and cards are built from the TECHNICAL LABS list in assets/js/content.js -->
+        <div class="filter-row" id="labs-filters" role="group" aria-label="Filter labs by skill category" hidden></div>
+        <div class="work-grid" id="labs-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= C2. APPLIED AI ================= -->
+    <section class="section" id="ai" aria-labelledby="ai-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="kicker">05 · Applied AI</p>
+          <h2 id="ai-title">AI as a working tool</h2>
+          <p class="section-intro">
+            How I use AI in project, training and documentation work. Each project is labeled
+            <em>Completed</em>, <em>In progress</em> or <em>Proposed</em>.
+          </p>
+        </header>
+
+        <!-- Cards are built from the AI PROJECTS list in assets/js/content.js -->
+        <div class="work-grid" id="ai-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= D. CREDENTIALS & EDUCATION ================= -->
+    <section class="section section-tinted" id="credentials" aria-labelledby="cred-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="kicker">06 · Credentials</p>
+          <h2 id="cred-title">Certifications &amp; education</h2>
+        </header>
+
+        <div class="cred-layout">
+          <div>
+            <h3 class="sub-heading">Earned credentials</h3>
+            <!-- Built from the credentials list in assets/js/content.js -->
+            <div id="cred-groups"></div>
           </div>
-          <div class="field">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-            <span class="error" aria-live="polite"></span>
-          </div>
-          <button type="submit" class="btn btn-accent">Send message</button>
-          <p class="form-status" id="form-status" aria-live="polite"></p>
-        </form>
+
+          <aside class="cred-side">
+            <div class="side-block">
+              <h3 class="sub-heading">Education</h3>
+              <ul class="plain-list" id="education-list"></ul>
+            </div>
+            <div class="side-block side-block-muted">
+              <h3 class="sub-heading">In progress &amp; upcoming</h3>
+              <p class="side-note">Learning goals, not earned credentials.</p>
+              <ul class="plain-list" id="upcoming-list"></ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= E. ABOUT ================= -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <header class="section-header">
+          <p class="kicker">07 · About</p>
+          <h2 id="about-title">From social work to project delivery</h2>
+        </header>
+
+        <!-- About paragraphs live in assets/js/content.js (ABOUT ME) -->
+        <div class="about-text" id="about-text"></div>
+      </div>
+    </section>
+
+    <!-- ================= F. CONTACT ================= -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <p class="kicker kicker-light">08 · Contact</p>
+        <h2 id="contact-title">Let's connect</h2>
+        <p class="contact-intro">
+          If you're hiring for project management, PMO, healthcare technology or IT work, I'd be glad to talk.
+        </p>
+        <ul class="contact-links">
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:f.akambasi@gmail.com">f.akambasi@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/francisca-akambasi/" target="_blank" rel="noopener noreferrer">
+              linkedin.com/in/francisca-akambasi<span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
+            <span class="contact-label">Resume</span>
+            <!-- Controlled by resumeFile in assets/js/content.js -->
+            <a href="#" class="resume-text" data-resume aria-disabled="true">Coming soon</a>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-row">
-      <span>© <span id="year"></span> Francisca Akambasi, PMP</span>
-      <a href="#top">Back to top ↑</a>
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Francisca Akambasi</p>
+      <p>Simulations referencing real companies are independent training exercises, not affiliated with or endorsed by those companies.</p>
     </div>
   </footer>
 
-  <!-- ============ CASE STUDY MODAL ============ -->
-  <div class="modal" id="project-modal" aria-hidden="true">
-    <div class="modal-backdrop" data-close></div>
-    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <button class="modal-close" data-close aria-label="Close case study">×</button>
-      <div class="modal-body" id="modal-body"></div>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
+  <!-- content.js must load BEFORE main.js -->
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
