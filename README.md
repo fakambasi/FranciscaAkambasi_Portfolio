@@ -14,14 +14,14 @@ PMP · PMO Operations · Agile Delivery · Healthcare IT · Cybersecurity
 
 I'm a PMP-certified project manager with a professional background in retail, healthcare and human services. I hold an MSW from the University of Michigan and a BSW from the University of Wyoming.
 
-Project management is my professional foundation. I currently serve as **Portfolio Lead, Healthcare Technology & Care Delivery** at Atlas Project Ops, where I lead the healthcare domain of a live, simulation-based PMO, and I'm in the **AI-Enabled Healthcare IT Technician** program at Per Scholas (November 30, 2026 to March 26, 2027). I'm building on that foundation with IT support and healthcare technology skills, cybersecurity coursework beginning in 2027, and practical use of AI tools for project and training work.
+Project management is my professional foundation. I currently serve as **Portfolio Lead, Healthcare Technology & Care Delivery** at Atlas Project Operations, where I lead the healthcare domain of a live, simulation-based PMO, and I'm in the **AI-Enabled Healthcare IT Technician** program at Per Scholas (November 30, 2026 to March 26, 2027). I'm building on that foundation with IT support and healthcare technology skills, cybersecurity coursework beginning in 2027, and practical use of AI tools for project and training work.
 
 ## What this portfolio contains
 
 | Section | What you'll find | Status |
 |---|---|---|
-| **Experience** | Portfolio Lead at Atlas Project Ops (current), Project Coordinator (Volunteer) at Atlas Project Ops (previous), Per Scholas training, and earlier experience | On the website |
-| **Selected work** | Healthcare Technology portfolio leadership at Atlas Project Ops, plus three Live PMO simulations with individual results | Full case studies in progress |
+| **Experience** | Portfolio Lead at Atlas Project Operations (current), Project Coordinator (Volunteer) at Atlas Project Operations (previous), Per Scholas training, and earlier experience | On the website |
+| **Selected work** | Healthcare Technology portfolio leadership at Atlas Project Operations, plus three Live PMO simulations with individual results | Full case studies in progress |
 | **Technical Labs & Demonstrations** | Hands-on lab exercises from Per Scholas training, with video demonstrations once completed and approved | Coming soon |
 | **Applied AI** | Interview Readiness Workshop Series and AI-assisted portfolio development | In progress |
 | **Credentials** | Project Management & Agile, IT Support & Technical, Artificial Intelligence, Cybersecurity, and Digital Badges | On the website |
@@ -74,7 +74,9 @@ FranciscaAkambasi_Portfolio/
     │   └── main.js     Builds the page from content.js
     ├── resume/         Resume PDF (added when available)
     ├── certificates/   Certificate images or PDFs (added when available)
-    └── badges/         Badge images (added when available)
+    ├── badges/         Badge images (added when available)
+    ├── fonts/          Web fonts (Cormorant Garamond, Source Sans 3) and their SIL Open Font License notices
+    └── images/         Headshot
 ```
 
 More folders (project case studies, labs, certifications) will be added as each section is documented.

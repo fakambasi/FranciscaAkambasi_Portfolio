@@ -154,7 +154,7 @@
         (fmt(a.detail) ? '<span class="ach-detail">' + fmt(a.detail) + "</span>" : "");
       var link = a.link && !isPlaceholder(a.link) ? a.link : "";
       return (
-        '<li class="ach-item' + (a.publish === false ? " is-unpublished" : "") + '">' +
+        '<li class="ach-item' + (a.style === "title" ? " is-title" : "") + (a.publish === false ? " is-unpublished" : "") + '">' +
           (REVIEW_MODE && a.publish === false ? '<span class="hidden-flag">Hidden (publish: false)</span>' : "") +
           (link ? '<a class="ach-link" href="' + esc(link) + '">' + inner + "</a>" : inner) +
         "</li>"

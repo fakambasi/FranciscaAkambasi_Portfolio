@@ -66,8 +66,8 @@ const PORTFOLIO = {
      (search for "hero-intro") so the page doesn't jump while loading.
      =================================================================== */
   heroIntro: [
-    "I'm a PMP-certified project management professional and portfolio leader with over nine years of experience across human services, higher education and retail operations.",
-    "My master's degree in social work, focused on management and leadership, shapes how I deliver projects: I connect business needs and technology with the people they serve.",
+    "I'm a PMP-certified project management professional and portfolio leader with over nine years of experience across human services, higher education, and retail operations.",
+    "My master's degree in social work, with a focus on management and leadership, shapes how I lead projects, work with people, and connect business needs with technology.",
   ],
 
 
@@ -78,6 +78,8 @@ const PORTFOLIO = {
        value    the large number or short word, for example "9+"
        label    what it measures
        detail   an optional second line (leave "" for none)
+       style    optional: "title" for a job title instead of a number
+                (shown in a smaller size so it balances the numbers)
        link     optional: a section or case study to link to,
                 for example "#credentials" (leave "" for none)
        publish  true = shown; false = hidden until it's verified
@@ -93,7 +95,7 @@ const PORTFOLIO = {
     { publish: true, value: "9+",   label: "Years of professional experience", detail: "", link: "#experience" },
     { publish: true, value: "PMP®", label: "Project Management Professional",   detail: "", link: "#credentials" },
     { publish: true, value: "MSW",  label: "Management & Leadership",            detail: "University of Michigan", link: "#credentials" },
-    { publish: true, value: "3",    label: "Industry backgrounds",               detail: "Human services, higher education & retail", link: "#experience" },
+    { publish: true, value: "Portfolio Lead", style: "title", label: "Healthcare Technology & Care Delivery", detail: "Atlas Project Operations", link: "#experience" },
 
     // ---------- Future highlights (hidden until verified) ----------
     { publish: false, value: "[Add number]", label: "Projects managed or coordinated", detail: "", link: "" },
@@ -126,11 +128,11 @@ const PORTFOLIO = {
       publish: true,
       label: "Current role",
       role: "Portfolio Lead, Healthcare Technology & Care Delivery",
-      org: "Atlas Project Ops",
+      org: "Atlas Project Operations",
       dates: "October 2026 – Present",
       meta: "Part-time · Remote",
       summary:
-        "Atlas Project Ops runs a live PMO where project managers deliver simulated enterprise projects under formal phase-gate governance. Each Portfolio Lead leads one domain of that PMO. I lead Healthcare Technology & Care Delivery: project environments where clinical workflow, patient safety, care delivery and health-sector requirements shape how the work is planned and delivered.",
+        "Atlas Project Operations runs a live PMO where project managers deliver simulated enterprise projects under formal phase-gate governance. Each Portfolio Lead leads one domain of that PMO. I lead Healthcare Technology & Care Delivery: project environments where clinical workflow, patient safety, care delivery and health-sector requirements shape how the work is planned and delivered.",
       groups: [
         {
           heading: "Portfolio leadership",
@@ -142,7 +144,7 @@ const PORTFOLIO = {
           heading: "Portfolio intelligence",
           duties: [
             "Track what health systems and payers fund and hire for, including CMS-0057-F prior authorization and interoperability rules, EHR platform cycles, ambient documentation and Joint Commission Accreditation 360",
-            "Capture sourced findings, with selected findings cleared by Atlas for publication; contributing author on Atlas Project Ops research",
+            "Capture sourced findings, with selected findings cleared by Atlas for publication; contributing author on Atlas Project Operations research",
           ],
         },
         {
@@ -178,11 +180,11 @@ const PORTFOLIO = {
       publish: true,
       label: "Previous role",
       role: "Project Coordinator (Volunteer)",
-      org: "Atlas Project Ops",
+      org: "Atlas Project Operations",
       dates: "August 2025 – [Add end month and year]",
       meta: "Remote",
       summary:
-        "Coordination role in Atlas Project Ops' simulation-based live PMO before I became Portfolio Lead.",
+        "Coordination role in Atlas Project Operations' simulation-based live PMO before I became Portfolio Lead.",
       duties: [
         "Coordinated documentation and phase-gate deliverables for project managers running concurrent simulated workstreams",
         "Guided members through charters, RAID logs and stakeholder registers ahead of gate reviews",
@@ -259,7 +261,7 @@ const PORTFOLIO = {
       publish: true,
       type: "Portfolio Leadership",
       title: "Building the Healthcare Technology Portfolio",
-      program: "Atlas Project Ops",
+      program: "Atlas Project Operations",
       role: "Portfolio Lead",
       summary:
         "The first assessment of Atlas's healthcare technology portfolio, delivered to Atlas leadership with project recommendations backed by cited market and employer evidence. Atlas approved one recommendation for development.",
@@ -489,7 +491,7 @@ const PORTFOLIO = {
   aboutApproach: "[Add your personal project management approach]",
 
   aboutAfter: [
-    "Today I lead the Healthcare Technology & Care Delivery portfolio at Atlas Project Ops, and I'm completing the AI-Enabled Healthcare IT Technician program at Per Scholas. Healthcare technology is where my interests meet: systems that only work when the people using them are supported.",
+    "Today I lead the Healthcare Technology & Care Delivery portfolio at Atlas Project Operations, and I'm completing the AI-Enabled Healthcare IT Technician program at Per Scholas. Healthcare technology is where my interests meet: systems that only work when the people using them are supported.",
   ],
 
 

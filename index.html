@@ -9,9 +9,12 @@
   <meta property="og:description" content="PMP · PMO Operations · Agile Delivery · Healthcare IT · Cybersecurity" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23292820'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23F8F6F1' text-anchor='middle'%3EFA%3C/text%3E%3C/svg%3E" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- Fonts are hosted in assets/fonts (SIL Open Font License; notices in that folder).
+       The four used on the first screen are preloaded so text doesn't shift as they arrive. -->
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/source-sans-3-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
 
   <!-- Stylesheet: the path and file name must match exactly (fixes the old styles.css / style.css mismatch) -->
   <link rel="stylesheet" href="assets/css/style.css" />
@@ -47,13 +50,13 @@
       <div class="container hero-inner">
         <div class="hero-text">
           <h1 id="hero-name">Hi, I'm Francine.</h1>
-          <p class="headline">Project Management &amp; AI-Enabled Delivery</p>
+          <p class="headline">Project Management &amp; <span class="nowrap">AI-Enabled</span> Delivery</p>
 
           <!-- The introduction paragraphs live in assets/js/content.js (HERO INTRODUCTION).
                The copy below is the same text, shown instantly while the page loads. -->
           <div class="hero-intro" id="hero-intro">
-            <p>I'm a PMP-certified project management professional and portfolio leader with over nine years of experience across human services, higher education and retail operations.</p>
-            <p>My master's degree in social work, focused on management and leadership, shapes how I deliver projects: I connect business needs and technology with the people they serve.</p>
+            <p>I'm a PMP-certified project management professional and portfolio leader with over nine years of experience across human services, higher education, and retail operations.</p>
+            <p>My master's degree in social work, with a focus on management and leadership, shapes how I lead projects, work with people, and connect business needs with technology.</p>
           </div>
 
           <ul class="capability-line" aria-label="Supporting capabilities">
@@ -91,7 +94,7 @@
         <dl class="hero-facts">
           <div>
             <dt>Currently</dt>
-            <dd><strong>Portfolio Lead, Healthcare Technology &amp; Care Delivery</strong> · Atlas Project Ops<br />
+            <dd>Portfolio Lead at Atlas Project Operations since October 2026<br />
                 AI-Enabled Healthcare IT Technician training at Per Scholas, through March 2027</dd>
           </div>
           <div data-open-to-block>

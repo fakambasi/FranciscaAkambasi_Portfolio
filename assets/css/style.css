@@ -5,6 +5,15 @@
    there and it updates everywhere on the site.
    ============================================================= */
 
+/* ---------- Fonts (self-hosted, SIL Open Font License 1.1) ----------
+   Files and license notices: assets/fonts/ */
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 500; font-display: swap; src: url("../fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/source-sans-3-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/source-sans-3-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/source-sans-3-latin-600-normal.woff2") format("woff2"); }
+
 :root {
   /* Approved palette */
   --espresso: #292820;      /* main text, dark sections */
@@ -528,7 +537,7 @@ mark.placeholder {
 
 /* Headline: larger, upright, espresso, with a short taupe rule above */
 .hero .headline {
-  font: 600 clamp(1.5rem, 2.3vw, 2.1rem) var(--serif);
+  font: 600 clamp(1.6rem, 2.45vw, 2.2rem) var(--serif);
   color: var(--espresso); line-height: 1.15; margin: 1rem 0 1.4rem;
 }
 .hero .headline::before {
@@ -574,15 +583,21 @@ mark.placeholder {
 .ach-item { padding: 0.25rem 1.75rem; border-left: 1px solid rgba(217, 210, 199, 0.22); }
 .ach-item:first-child { border-left: 0; padding-left: 0; }
 .ach-link { display: block; color: inherit; text-decoration: none; }
-.ach-value { display: block; font: 600 clamp(2.3rem, 3.4vw, 3.1rem) var(--serif); line-height: 1; color: var(--ivory); }
-.ach-label {
-  display: block; margin-top: 0.65rem; font-size: 0.78rem; font-weight: 600;
-  letter-spacing: 0.1em; text-transform: uppercase; color: var(--sand);
+.ach-value {
+  display: flex; align-items: flex-end; min-height: clamp(2.3rem, 3.4vw, 3.1rem);
+  font: 600 clamp(2.3rem, 3.4vw, 3.1rem) var(--serif); line-height: 1; color: var(--ivory);
 }
-.ach-detail { display: block; margin-top: 0.25rem; font-size: 0.875rem; color: #B3AC9F; }
+/* A job title instead of a number: smaller, so it sits level with the numbers */
+.ach-item.is-title .ach-value { font-size: clamp(1.6rem, 2.3vw, 2.05rem); line-height: 1.05; }
+.ach-label {
+  display: block; margin-top: 0.7rem; font-size: 0.84rem; font-weight: 600;
+  letter-spacing: 0.05em; text-transform: uppercase; color: var(--sand); line-height: 1.4;
+}
+.ach-detail { display: block; margin-top: 0.3rem; font-size: 0.95rem; color: #C4BDB1; line-height: 1.4; }
 .ach-link:hover .ach-label, .ach-link:focus-visible .ach-label { color: var(--ivory); }
 .ach-link:focus-visible { outline-color: var(--sand); }
-.ach-value .reg { font-size: 0.45em; vertical-align: super; margin-left: 0.05em; }
+.ach-value .reg { font-size: 0.45em; align-self: flex-start; margin: 0.12em 0 0 0.06em; }
+.nowrap { white-space: nowrap; }
 .hero .capability-line .reg { font-size: 0.75em; vertical-align: super; margin-left: 0.05em; }
 .ach-item.is-unpublished { opacity: 0.75; border-left-style: dashed; }
 
@@ -620,6 +635,7 @@ mark.placeholder {
 }
 @media (max-width: 420px) {
   .hero-photo { width: min(240px, 66%); }
-  .ach-value { font-size: 2.1rem; }
+  .ach-value { font-size: 2.1rem; min-height: 2.1rem; }
+  .ach-item.is-title .ach-value { font-size: 1.45rem; }
   .ach-item { padding: 0 0.9rem; }
 }
