@@ -110,6 +110,7 @@
         el.textContent = el.classList.contains("btn") ? "Download resume" : "Download PDF";
         el.setAttribute("download", "");
         el.removeAttribute("aria-disabled");
+        el.hidden = false;
       } else {
         // Placeholder: goes nowhere, so it can never open a missing file.
         el.addEventListener("click", function (e) { e.preventDefault(); });
@@ -117,22 +118,16 @@
     });
   }
 
-  /* ---------- Professional introduction ---------- */
+  /* ---------- Hero introduction ---------- */
   function renderIntro() {
     var el = document.getElementById("hero-intro");
-    if (!el) return;
-    var years = PORTFOLIO.yearsOfExperience;
-    var first;
-    if (!isPlaceholder(years)) {
-      first = "I'm a PMP-certified project manager with " + esc(years) +
-        " years of professional experience and a background in retail, healthcare and human services.";
-    } else if (REVIEW_MODE) {
-      first = "I'm a PMP-certified project manager with " + fmt(years) +
-        " years of professional experience and a background in retail, healthcare and human services.";
-    } else {
-      first = "I'm a PMP-certified project manager with a professional background in retail, healthcare and human services.";
-    }
-    el.innerHTML = first + " " + fmt(PORTFOLIO.introRest);
+    if (!el || !PORTFOLIO.heroIntro) return;
+    var html = PORTFOLIO.heroIntro
+      .map(fmt)
+      .filter(function (t) { return t; })
+      .map(function (t) { return "<p>" + t + "</p>"; })
+      .join("");
+    if (html) el.innerHTML = html;
   }
 
   // Headed groups of duties (used by the Atlas Portfolio Lead card)
@@ -143,6 +138,29 @@
       return items ? '<div class="duty-group"><h4>' + fmt(g.heading) + "</h4>" + items + "</div>" : "";
     }).join("");
     return html ? '<div class="duty-groups">' + html + "</div>" : "";
+  }
+
+  /* ---------- Achievement strip ---------- */
+  function renderAchievements() {
+    var list = document.getElementById("achievement-list");
+    if (!list) return;
+    var items = (PORTFOLIO.achievements || []).filter(function (a) {
+      return REVIEW_MODE || (a.publish === true && !isPlaceholder(a.value) && !isPlaceholder(a.label));
+    });
+    list.innerHTML = items.map(function (a) {
+      var inner =
+        '<span class="ach-value">' + fmt(a.value).replace("®", '<span class="reg">®</span>') + "</span>" +
+        '<span class="ach-label">' + fmt(a.label) + "</span>" +
+        (fmt(a.detail) ? '<span class="ach-detail">' + fmt(a.detail) + "</span>" : "");
+      var link = a.link && !isPlaceholder(a.link) ? a.link : "";
+      return (
+        '<li class="ach-item' + (a.style === "title" ? " is-title" : "") + (a.publish === false ? " is-unpublished" : "") + '">' +
+          (REVIEW_MODE && a.publish === false ? '<span class="hidden-flag">Hidden (publish: false)</span>' : "") +
+          (link ? '<a class="ach-link" href="' + esc(link) + '">' + inner + "</a>" : inner) +
+        "</li>"
+      );
+    }).join("");
+    list.closest(".achievements").hidden = !items.length;
   }
 
   /* ---------- Roles I'm pursuing ---------- */
@@ -567,6 +585,7 @@
     setupReviewMode();
     setupResume();
     renderIntro();
+    renderAchievements();
     renderOpenTo();
     renderExperience();
     renderWork();
