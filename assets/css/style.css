@@ -533,10 +533,20 @@ mark.placeholder {
   box-shadow: 0 0 0 1px rgba(41, 40, 32, 0.06), 0 22px 44px -30px rgba(41, 40, 32, 0.35);
 }
 
-/* Tablet and phone: photo sits above your name, at a modest size */
+/* Desktop: a little less empty space above the hero (was 7rem) */
+.hero { padding-top: 4.5rem; }
+
+/* Tablet and phone: photo centered above your name, text stays left-aligned */
 @media (max-width: 900px) {
-  .hero-inner { grid-template-columns: 1fr; gap: 2rem; }
-  .hero-photo { order: -1; padding-top: 0; width: min(280px, 62%); }
+  .hero { padding-top: 2.5rem; }
+  .hero-inner { grid-template-columns: 1fr; gap: 1.75rem; }
+  .hero-photo { order: -1; padding-top: 0; width: min(280px, 62%); justify-self: center; }
+  .hero .kicker { margin-bottom: 0.6rem; }
+  .hero .headline { margin: 0.5rem 0 1.5rem; }
+}
+@media (max-width: 760px) {
+  .hero { padding-top: 2rem; }
+  .hero-inner { gap: 1.5rem; }
 }
 @media (max-width: 420px) {
   .hero-photo { width: min(220px, 64%); }
