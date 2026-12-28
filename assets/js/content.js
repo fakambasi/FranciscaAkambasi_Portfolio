@@ -5,9 +5,10 @@
    This is the ONLY file you need to edit to update your website.
    In Notepad, press Ctrl + F and search for a section name:
 
-     RESUME                      PROFESSIONAL INTRODUCTION
-     ROLES I'M PURSUING          EXPERIENCE
-     ATLAS PROJECT OPS           PERSCHOLAS TRAINING
+     RESUME                      HERO INTRODUCTION
+     ACHIEVEMENTS                ROLES I'M PURSUING
+     EXPERIENCE                  ATLAS PROJECT OPS
+     PERSCHOLAS TRAINING
      EARLIER EXPERIENCE          SELECTED WORK
      TECHNICAL LABS              AI PROJECTS
      CERTIFICATIONS              DIGITAL BADGES
@@ -58,16 +59,47 @@ const PORTFOLIO = {
 
 
   /* ===================================================================
-     PROFESSIONAL INTRODUCTION   (the paragraph under your name)
+     HERO INTRODUCTION   (the paragraphs under "Hi, I'm Francine.")
      ===================================================================
-     Type a number only, for example:  yearsOfExperience: "8",
-     While it says [Add number], the site shows the sentence without
-     a number.
+     Each line in quotation marks is one paragraph.
+     If you change this text, also update the same text in index.html
+     (search for "hero-intro") so the page doesn't jump while loading.
      =================================================================== */
-  yearsOfExperience: "[Add number]",
+  heroIntro: [
+    "I'm a PMP-certified project management professional and portfolio leader with over nine years of experience across human services, higher education and retail operations.",
+    "My master's degree in social work, focused on management and leadership, shapes how I deliver projects: I connect business needs and technology with the people they serve.",
+  ],
 
-  introRest:
-    "I plan and coordinate projects so the work stays organized and the people it serves stay in focus. I'm now building hands-on skills in IT support, healthcare technology and cybersecurity.",
+
+  /* ===================================================================
+     ACHIEVEMENTS   (the dark strip under the introduction)
+     ===================================================================
+     Each { ... } block is one highlight.
+       value    the large number or short word, for example "9+"
+       label    what it measures
+       detail   an optional second line (leave "" for none)
+       link     optional: a section or case study to link to,
+                for example "#credentials" (leave "" for none)
+       publish  true = shown; false = hidden until it's verified
+
+     TO ADD ONE: copy a whole block, paste it in the order you want,
+     change the words, and set publish: true. Four or five highlights
+     fit best on one row; six or more wrap neatly onto a second row.
+
+     Only publish a number once you can back it up. Label simulation
+     results as simulations, for example detail: "Live PMO simulation".
+     =================================================================== */
+  achievements: [
+    { publish: true, value: "9+",   label: "Years of professional experience", detail: "", link: "#experience" },
+    { publish: true, value: "PMP®", label: "Project Management Professional",   detail: "", link: "#credentials" },
+    { publish: true, value: "MSW",  label: "Management & Leadership",            detail: "University of Michigan", link: "#credentials" },
+    { publish: true, value: "3",    label: "Industry backgrounds",               detail: "Human services, higher education & retail", link: "#experience" },
+
+    // ---------- Future highlights (hidden until verified) ----------
+    { publish: false, value: "[Add number]", label: "Projects managed or coordinated", detail: "", link: "" },
+    { publish: false, value: "[Add number]", label: "Professionals coached or mentored", detail: "", link: "" },
+    { publish: false, value: "[Add number]", label: "Workshops delivered", detail: "", link: "" },
+  ],
 
 
   /* ===================================================================

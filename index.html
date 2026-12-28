@@ -46,42 +46,31 @@
     <section class="hero" id="top" aria-labelledby="hero-name">
       <div class="container hero-inner">
         <div class="hero-text">
-        <p class="kicker">Portfolio</p>
-        <h1 id="hero-name">Francisca Akambasi</h1>
-        <p class="headline">Project Management &amp; AI-Enabled Delivery</p>
+          <h1 id="hero-name">Hi, I'm Francine.</h1>
+          <p class="headline">Project Management &amp; AI-Enabled Delivery</p>
 
-        <!-- The introduction text lives in assets/js/content.js (PROFESSIONAL INTRODUCTION) -->
-        <p class="hero-intro" id="hero-intro">
-          I'm a PMP-certified project manager with a professional background in retail, healthcare and
-          human services.
-        </p>
-
-        <ul class="capability-line" aria-label="Supporting capabilities">
-          <li>PMP</li>
-          <li>PMO Operations</li>
-          <li>Agile Delivery</li>
-          <li>Healthcare IT</li>
-          <li>Cybersecurity</li>
-        </ul>
-
-        <dl class="hero-facts">
-          <div>
-            <dt>Now</dt>
-            <dd>Portfolio Lead, Healthcare Technology &amp; Care Delivery at Atlas Project Ops<br />
-                AI-Enabled Healthcare IT Technician training at Per Scholas, through March 2027</dd>
+          <!-- The introduction paragraphs live in assets/js/content.js (HERO INTRODUCTION).
+               The copy below is the same text, shown instantly while the page loads. -->
+          <div class="hero-intro" id="hero-intro">
+            <p>I'm a PMP-certified project management professional and portfolio leader with over nine years of experience across human services, higher education and retail operations.</p>
+            <p>My master's degree in social work, focused on management and leadership, shapes how I deliver projects: I connect business needs and technology with the people they serve.</p>
           </div>
-          <div data-open-to-block>
-            <dt>Open to</dt>
-            <!-- Text comes from openTo in assets/js/content.js -->
-            <dd data-open-to></dd>
-          </div>
-        </dl>
 
-        <div class="hero-actions">
-          <a href="#work" class="btn btn-solid">Explore my work</a>
-          <!-- The resume button is controlled by "resumeFile" in assets/js/content.js -->
-          <a href="#" class="btn btn-outline" id="resume-btn" data-resume aria-disabled="true">Resume coming soon</a>
-        </div>
+          <ul class="capability-line" aria-label="Supporting capabilities">
+            <li>PMP<span class="reg">®</span></li>
+            <li>PMO Operations</li>
+            <li>Agile Delivery</li>
+            <li>Healthcare IT</li>
+            <li>Cybersecurity</li>
+            <li>AI-Enabled Delivery</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-solid">Explore my work</a>
+            <a href="#contact" class="btn btn-outline">Let's connect</a>
+            <!-- Appears automatically once resumeFile is set in assets/js/content.js -->
+            <a href="#" class="btn btn-outline hero-resume" data-resume data-resume-optional hidden>Download resume</a>
+          </div>
         </div>
 
         <!-- Professional headshot: assets/images/francisca-akambasi-headshot.webp (800 x 800) -->
@@ -90,6 +79,27 @@
                alt="Francisca Akambasi, professional headshot."
                width="800" height="800" fetchpriority="high" decoding="async" />
         </figure>
+      </div>
+
+      <!-- Achievement strip: built from ACHIEVEMENTS in assets/js/content.js -->
+      <div class="achievements" aria-label="Professional highlights">
+        <ul class="container achievement-list" id="achievement-list"></ul>
+      </div>
+
+      <!-- Current role and target roles -->
+      <div class="container hero-now">
+        <dl class="hero-facts">
+          <div>
+            <dt>Currently</dt>
+            <dd><strong>Portfolio Lead, Healthcare Technology &amp; Care Delivery</strong> · Atlas Project Ops<br />
+                AI-Enabled Healthcare IT Technician training at Per Scholas, through March 2027</dd>
+          </div>
+          <div data-open-to-block>
+            <dt>Open to</dt>
+            <!-- Text comes from openTo in assets/js/content.js -->
+            <dd data-open-to></dd>
+          </div>
+        </dl>
       </div>
     </section>
 
